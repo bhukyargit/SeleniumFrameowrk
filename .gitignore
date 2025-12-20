@@ -1,0 +1,11 @@
+/target/
+/extentReport/
+/log/
+/test-output/
+.classpath
+.project
+/.settings/
+/.gitignore/
+/bin/
+/config/
+/doc/
